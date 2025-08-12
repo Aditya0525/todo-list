@@ -1,0 +1,17 @@
+# Python cache files
+__pycache__/
+
+# SQLite database file
+tasks.db
+
+# Virtual environment folder
+venv/
+
+# VSCode settings folder (optional)
+.vscode/
+
+# macOS system files (optional)
+.DS_Store
+
+# Environment variable files (if you add any)
+.env
